@@ -34,4 +34,8 @@ public class Loan {
     private Status status;
 
     private LocalDate createdDate;
+
+    private Double emiAmount;
+
+    private Double remainingBalance;
 }
